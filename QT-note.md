@@ -1,7 +1,7 @@
 # Welcome to the hello-world wiki for QT5.6.0!
 # 修改字体、大小、颜色
 ## QLabel   
- `QLabel *lab = new QLabel(tr("hello world"));    
+`QLabel *lab = new QLabel(tr("hello world"));    
 
 /* 设置字体：宋体，大小：18号，粗细：常规 */     
 lab->setFont(QFont("宋体"， 18， QFont::Normal));   
