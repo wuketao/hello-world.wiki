@@ -34,5 +34,5 @@
 ### Lay Out Vertically / Lay Out Horizontal 与 Lay Out In a Grid类似
 ## QScrollArea
 ### 去边框
-    属性frameShape -> NoFrame
-    代码修改：setFrameShape(QFrame::NoFrame);
+    1、属性frameShape -> NoFrame
+    2、若希望从代码修改：setFrameShape(QFrame::NoFrame);
