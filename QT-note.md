@@ -32,3 +32,7 @@
     1、先把部件大概摆放好
     2、tool->Form Editor->Lay out In a &Grid 或者快捷键 Ctrl + G
 ### Lay Out Vertically / Lay Out Horizontal 与 Lay Out In a Grid类似
+## QScrollArea
+### 去边框
+    属性frameShape -> NoFrame
+    代码修改：setFrameShape(QFrame::NoFrame);
