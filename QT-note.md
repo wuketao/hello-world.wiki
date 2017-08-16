@@ -7,6 +7,8 @@
     /* 设置字颜色：红色 */  
     QPalette palette;  
     palette->setColor(QPalette::WindowText, Qt::red);
+## 利用setStyleSheet进行设置
+   label->setStyleSheet(tr("color: red; background-color: rgb(0, 255, 255)"));
 # 修改的应用ICON
 可参考QT助手的“Setting the Application Icon”章节
 ## 基于window系统
@@ -20,3 +22,13 @@
 2. 在myapp.rc中添加一行`IDI_ICON1               ICON    DISCARDABLE     "myappico.ico"`
 3. 在.pro文件中添加一行'RC_FILE = myapp.rc'
 4. 执行qmake重新生成Makefile和.exe可执行文件即可
+
+# 窗口布局-qdesigner
+## 让部件跟随窗口变化而变化
+### 设置顶级布局管理器
+    顶级布局管理器的对象可以是QWidget，设置 Lay Out Vertically 即可
+## 在某个控件如QWidget内进行布局
+### Lay Out In a Grid
+    1、先把部件大概摆放好
+    2、tool->Form Editor->Lay out In a &Grid 或者快捷键 Ctrl + G
+### Lay Out Vertically / Lay Out Horizontal 与 Lay Out In a Grid类似
