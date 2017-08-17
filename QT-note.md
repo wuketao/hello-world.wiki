@@ -36,3 +36,5 @@
 ### 去边框
     1、属性frameShape -> NoFrame
     2、若希望从代码修改：setFrameShape(QFrame::NoFrame);
+### 设置颜色
+    styleSheet->background-color:white; // 设置成白色
