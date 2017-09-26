@@ -38,3 +38,6 @@
     2、若希望从代码修改：setFrameShape(QFrame::NoFrame);
 ### 设置颜色
     styleSheet->background-color:white; // 设置成白色
+
+# sqlite
+## 加密：可用sqlcipher
