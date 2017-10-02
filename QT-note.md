@@ -41,3 +41,12 @@
 
 # sqlite
 ## 加密：可用sqlcipher
+
+# Qt之模式、非模式、半模式对话框
+## 模式对话-阻止访问应用程序其他窗口
+    1、对话框采用 exec() 来显示
+    2、setWindowModality(Qt::ApplicationModal)
+       setModal(true);
+       show(); (or exec();)
+## 非模式-在访问子窗口时，仍可以访问父窗口
+## 半模式-在访问子窗口时，父窗口会随子窗口的进度变化，但仍无法访问父窗口？（这里不太确定，待定！）
