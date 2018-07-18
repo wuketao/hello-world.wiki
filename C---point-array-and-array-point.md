@@ -1,4 +1,4 @@
-# pointer which point to a array
+# pointer which point to a array, like: unsigned int (*a)[4]
 `int line_decode2(char const*buf, unsigned int (*a)[4])`
 
 `{`
@@ -40,7 +40,7 @@
 	return 0;
 `}`
 
-# array element is pointer
+# array element is pointer, like: unsigned int *a[4]
 `int line_decode(char const*buf, unsigned int *a[4])`
 
 `{`
