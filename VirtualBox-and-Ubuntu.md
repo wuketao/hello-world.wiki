@@ -11,7 +11,7 @@
 ## 查找原因
 1. 是否在设置共享文件夹时未勾选`自动挂载`选项
 尝试后，重启仍然挂载失败，进系统使用`mount`命令查看，发现share已经挂载成功，不过是挂载在`/media/sf_share`目录下
-2. 网站上查到一种说法：使用`/etc/fstab`下添加命令的方式挂载不正确，理由是系统启动调用`/etc/fstab`的顺序早于挂载`vboxsf`，因此无法执行成功，并且提供了一种方法，即将挂载命令`mount -t vboxsf sharing /mnt/share`添加到`/etc/rc.local`文件中；依葫芦画瓢，由于我的文件夹共享名为`share`，因此就用`share`替代`sharing`进行尝试，重启，发现还是挂载失败，查找系统日志，发现如下一行日志：
+2. [网站上](https://blog.csdn.net/gao1440156051/article/details/51590026)查到一种说法：使用`/etc/fstab`下添加命令的方式挂载不正确，理由是系统启动调用`/etc/fstab`的顺序早于挂载`vboxsf`，因此无法执行成功，并且提供了一种方法，即将挂载命令`mount -t vboxsf sharing /mnt/share`添加到`/etc/rc.local`文件中；依葫芦画瓢，由于我的文件夹共享名为`share`，因此就用`share`替代`sharing`进行尝试，重启，发现还是挂载失败，查找系统日志，发现如下一行日志：
 `kernel: [   13.385194] 00:00:00.039820 automount vbsvcAutoMountWorker: Shared folder 'share' was mounted to '/media/sf_share'`；采用`mount`命令查看，发现并没有`share`挂载的记录
 3. **推测**：`share`这个名字被系统的某个进程预定了
 3. 验证**推测**
