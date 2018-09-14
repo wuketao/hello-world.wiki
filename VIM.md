@@ -1,5 +1,6 @@
-* tab set to 4 space, and next line auto indent link current line
+## install vim ctags cscope taglist
 
-set tabstop=4
-set softtabtop=4
-set autoindent
+## tab set to 4 space, and next line auto indent link current line
+    set tabstop=4
+    set softtabtop=4
+    set autoindent
