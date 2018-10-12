@@ -10,3 +10,12 @@
 
 ## sed tutorial
 [sed tutorial](https://www.tutorialspoint.com/sed)
+
+## 论文
+[中国国家数字图书馆](http://mylib.nlc.cn/web/guest)
+[全国图书馆参考咨询联盟](http://www.ucdrs.superlib.net/)
+[长春理工图书馆资源-知网，访问账号：cclglib   访问密码：cclglib]（http://210.47.0.21:80/http/cnki.net/www/80/）
+[长春理工图书馆资源-EBSCO，访问账号：cclglib   访问密码：cclglib]（http://210.47.0.21:80/http/ebscohost.com/search/80/）
+[长春理工图书馆资源-维普，访问账号：cclglib   访问密码：cclglib]（http://210.47.0.21:80/http/cqvip.com/lib/80/）
+[长春理工图书馆资源-CALIS外文期刊网，访问账号：cclglib   访问密码：cclglib]（http://210.47.0.21:80/http/calis.edu.cn/ccc/80/index.php?op=index）
+[长春理工图书馆资源-万方数据，访问账号：cclglib   访问密码：cclglib]（http://210.47.0.21:80/http/wanfangdata.com.cn/c.g/80/Conference.aspx）
